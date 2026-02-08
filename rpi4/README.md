@@ -4,7 +4,7 @@ The preferred way of building the guest kernel and the root filesystem is to
 use the meta-sel4 Yocto layer. But if you are outside the TII organization or
 do not want to setup Yocto, you can do it the old way.
 
-See https://github.com/tiiuae/tii_sel4_build/#rebuilding-guest-vm-components
+See https://github.com/virtioso/virtioso-build/#rebuilding-guest-vm-components
 on how to use Yocto.
 
 ## Build instructions
